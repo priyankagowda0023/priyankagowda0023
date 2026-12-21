@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Priyanka Gowda 👋
 
-<!--
-**priyankagowda0023/priyankagowda0023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science & Design Engineering Student
 
-Here are some ideas to get you started:
+🎓 3rd Year? No — 3rd Semester CSD Student at SJCIT, Chikkaballapur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development, Artificial Intelligence and Technology.
+
+🌱 Currently Learning:
+- Data Structures and Algorithms
+- C Programming
+- Python
+- Web Development
+- AI & Machine Learning
+
+🚀 Projects:
+- AI Based Car Price Prediction
+- Automated AI Resume Screening System
+
+🤝 Interested in:
+- Hackathons
+- Open Source Contributions
+- Internships
+- Learning New Technologies
+
+📫 Connect with me:
+- LinkedIn: Add your LinkedIn URL here
+www.linkedin.com/in/priyanka---n
+
+
+⭐ Always learning, building and growing!
