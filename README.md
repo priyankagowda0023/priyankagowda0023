@@ -23,9 +23,15 @@
 - Internships
 - Learning New Technologies
 
-📫 Connect with me:
-- LinkedIn:www.linkedin.com/in/priyanka---n
+---
 
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/priyanka---n)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/priyankagowda0023)
+
+---
 
 ⭐ Always learning, building and growing!
 
