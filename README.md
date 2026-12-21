@@ -2,7 +2,7 @@
 
 ### Computer Science & Design Engineering Student
 
-🎓 3rd Year? No — 3rd Semester CSD Student at SJCIT, Chikkaballapur.
+🎓3rd Semester CSD Student at SJCIT, Chikkaballapur.
 
 💻 Interested in Software Development, Artificial Intelligence and Technology.
 
