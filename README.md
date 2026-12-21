@@ -24,8 +24,7 @@
 - Learning New Technologies
 
 📫 Connect with me:
-- LinkedIn: Add your LinkedIn URL here
-www.linkedin.com/in/priyanka---n
+- LinkedIn:www.linkedin.com/in/priyanka---n
 
 
 ⭐ Always learning, building and growing!
