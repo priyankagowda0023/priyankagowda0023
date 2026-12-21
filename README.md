@@ -1,4 +1,4 @@
-# Hi, I'm Priyanka Gowda 👋
+# Hi, I'm Priyanka N 👋
 
 ### Computer Science & Design Engineering Student
 
